@@ -1,0 +1,144 @@
+{
+  "format": 2,
+  "dictionaryFormat": "AKT2",
+  "packFormat": "AKX1",
+  "languages": [
+    {
+      "id": "en",
+      "name": "English",
+      "native": "English",
+      "layout": "qwerty",
+      "autocorrect": false,
+      "bundled": true,
+      "version": 1,
+      "licence": "Unknown - not recorded in the project files",
+      "source": "Inherited from Adaptive Keyboard v1.28 assets/trie.bin (origin not documented)",
+      "words": 100002,
+      "nodes": 224586
+    },
+    {
+      "id": "cs",
+      "name": "Czech",
+      "native": "Čeština",
+      "layout": "qwertz",
+      "autocorrect": true,
+      "bundled": false,
+      "version": 2,
+      "licence": "All rights reserved - for use in Adaptive Keyboard only",
+      "source": "Adaptive Keyboard Czech dictionary and autocorrection table",
+      "words": 798506,
+      "nodes": 1856124,
+      "files": [
+        {
+          "name": "SOURCE.txt",
+          "size": 212,
+          "sha256": "46c4d22b2a62a0f0ab32c09e6cd52c37575f18418049c9eae925498a4b3c52fd"
+        },
+        {
+          "name": "corrections.dat",
+          "size": 4679918,
+          "sha256": "f5611856b93e38bcb55b57d9daff717ac0d3e28252abeed6a5c00facfe5d8e2f"
+        },
+        {
+          "name": "trie.dat",
+          "size": 2053458,
+          "sha256": "7f5755e9f7096484180f35d2980b43578255444b039fc59fe075edd2da3b6cb4"
+        }
+      ],
+      "file": "cs-2.zip",
+      "size": 6733845,
+      "sha256": "7dcafe4a78465ccfc797ceadbfc8f85db17e22466c33bc2dcd4aef65501e55e9",
+      "installedSize": 6733588
+    },
+    {
+      "id": "de",
+      "name": "German",
+      "native": "Deutsch",
+      "layout": "qwertz",
+      "autocorrect": false,
+      "bundled": false,
+      "version": 1,
+      "licence": "CC BY-SA 4.0",
+      "source": "https://github.com/hermitdave/FrequencyWords/tree/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/de/de_full.txt",
+      "words": 150197,
+      "sourceWords": 152021,
+      "nodes": 420155,
+      "files": [
+        {
+          "name": "SOURCE.txt",
+          "size": 698,
+          "sha256": "c0f096d34f342ec8d336966502c6ddceb88921b222ae1fd0feb49eb3b48eb611"
+        },
+        {
+          "name": "trie.bin",
+          "size": 3413768,
+          "sha256": "7445675a896aaa4a06163dbb69e2cebecba595ffd8543ef0e35566a41bb771db"
+        }
+      ],
+      "file": "de-1.zip",
+      "size": 559384,
+      "sha256": "00cceb1673bc8443a095394520eb2c0d0f0b8176806c25095b2351f50a5ad0db",
+      "installedSize": 3414466
+    },
+    {
+      "id": "it",
+      "name": "Italian",
+      "native": "Italiano",
+      "layout": "qwerty",
+      "autocorrect": false,
+      "bundled": false,
+      "version": 1,
+      "licence": "CC BY-SA 4.0",
+      "source": "https://github.com/hermitdave/FrequencyWords/tree/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/it/it_full.txt",
+      "words": 161067,
+      "sourceWords": 165307,
+      "nodes": 355373,
+      "files": [
+        {
+          "name": "SOURCE.txt",
+          "size": 698,
+          "sha256": "c0f096d34f342ec8d336966502c6ddceb88921b222ae1fd0feb49eb3b48eb611"
+        },
+        {
+          "name": "trie.bin",
+          "size": 2887414,
+          "sha256": "17eb5e3f480c2d7773478ab403528f1d621eb1cc52e65cd73fbfdf7a3cd9a779"
+        }
+      ],
+      "file": "it-1.zip",
+      "size": 455995,
+      "sha256": "bf07cfea7eaa7e547e86195c7dcd63eac04ba15b0be486da349af86c35012ac4",
+      "installedSize": 2888112
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "native": "Español",
+      "layout": "qwerty",
+      "autocorrect": false,
+      "bundled": false,
+      "version": 1,
+      "licence": "CC BY-SA 4.0",
+      "source": "https://github.com/hermitdave/FrequencyWords/tree/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/es/es_full.txt",
+      "words": 214873,
+      "sourceWords": 230664,
+      "nodes": 441835,
+      "files": [
+        {
+          "name": "SOURCE.txt",
+          "size": 698,
+          "sha256": "c0f096d34f342ec8d336966502c6ddceb88921b222ae1fd0feb49eb3b48eb611"
+        },
+        {
+          "name": "trie.bin",
+          "size": 3589918,
+          "sha256": "0216b22b76d36bb336174c4521cd8a1605e3091a026f91496c2d7a4430a6c127"
+        }
+      ],
+      "file": "es-1.zip",
+      "size": 571507,
+      "sha256": "403e4551d5c4e28fa689d6d242826b17cb1935cda3e753ffd1530032bffa592c",
+      "installedSize": 3590616
+    }
+  ]
+}
