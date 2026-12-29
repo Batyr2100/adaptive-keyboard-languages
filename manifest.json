@@ -22,16 +22,16 @@
       "layout": "qwertz",
       "autocorrect": true,
       "bundled": false,
-      "version": 3,
-      "licence": "All rights reserved - for use in Adaptive Keyboard only",
-      "source": "Adaptive Keyboard Czech dictionary and autocorrection table",
+      "version": 4,
+      "licence": "GPL-2.0-or-later (Hunspell cs_CZ) + CC BY-SA 4.0 (FrequencyWords 2016)",
+      "source": "https://github.com/LibreOffice/dictionaries/tree/master/cs_CZ ; https://github.com/hermitdave/FrequencyWords/tree/master/content/2016/cs",
       "words": 798506,
       "nodes": 1856124,
       "files": [
         {
           "name": "SOURCE.txt",
-          "size": 212,
-          "sha256": "46c4d22b2a62a0f0ab32c09e6cd52c37575f18418049c9eae925498a4b3c52fd"
+          "size": 995,
+          "sha256": "10dfb5ed2aa96a56ed4a66a7242ee0c0fd12e7d769c60752d0cc050cd8d08ffc"
         },
         {
           "name": "cz_corrections.bin",
@@ -44,10 +44,10 @@
           "sha256": "45344235abc3e56dd73d45885bae7355c464427bc1c043aeccd9f848f7f30bd6"
         }
       ],
-      "file": "cs-3.zip",
-      "size": 6733823,
-      "sha256": "a56ba5ee96a79aeacef8a657ac3b00c8f2d419f4f27dd6e433a4ef5af75fc01c",
-      "installedSize": 31268230
+      "file": "cs-4.zip",
+      "size": 6734235,
+      "sha256": "f5a3f5f78a377b593b7817cfbbc13d12c31cd1a1746e2cda791d313dd5d53311",
+      "installedSize": 31269013
     },
     {
       "id": "de",

@@ -1,10 +1,9 @@
-# Copyright
+# Copyright and licences
 
-Copyright (c) 2026 Batyr Gaparov. All rights reserved.
+The dictionaries in this repository are **not** proprietary. They are adapted from free word lists
+and stay under those lists' licences; see [NOTICE.md](NOTICE.md) for sources and terms:
 
-This applies to the Czech dictionary and autocorrection table (`cs-3.zip`), the pack format,
-the manifest and everything else in this repository, except the third-party material listed in [NOTICE.md](NOTICE.md).
+- Czech (`cs-4.zip`): GNU GPL version 2 or later (Hunspell cs_CZ) and CC BY-SA 4.0 (FrequencyWords 2016).
+- German, Italian, Spanish (`de-1.zip`, `it-1.zip`, `es-1.zip`): CC BY-SA 4.0 (FrequencyWords 2018).
 
-These files are provided only for use by the Adaptive Keyboard app. Without written permission you may not copy,
-extract, modify, redistribute or use them in other software. Making this repository public does not grant
-any licence to its contents.
+The Adaptive Keyboard app itself (source code, name) is © 2026 Batyr Gaparov and is not part of this repository.
