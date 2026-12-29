@@ -9,11 +9,11 @@
       "layout": "qwerty",
       "autocorrect": false,
       "bundled": true,
-      "version": 1,
-      "licence": "Unknown - not recorded in the project files",
-      "source": "Inherited from Adaptive Keyboard v1.28 assets/trie.bin (origin not documented)",
-      "words": 100002,
-      "nodes": 224586
+      "version": 2,
+      "licence": "Apache-2.0 (Android Open Source Project) + SCOWL licence (permissive)",
+      "source": "https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/refs/heads/main/dictionaries/ ; http://wordlist.aspell.net/ (SCOWL 2020.12.07)",
+      "words": 183658,
+      "nodes": 409456
     },
     {
       "id": "cs",
@@ -22,7 +22,7 @@
       "layout": "qwertz",
       "autocorrect": true,
       "bundled": false,
-      "version": 4,
+      "version": 5,
       "licence": "GPL-2.0-or-later (Hunspell cs_CZ) + CC BY-SA 4.0 (FrequencyWords 2016)",
       "source": "https://github.com/LibreOffice/dictionaries/tree/master/cs_CZ ; https://github.com/hermitdave/FrequencyWords/tree/master/content/2016/cs",
       "words": 798506,
@@ -30,13 +30,13 @@
       "files": [
         {
           "name": "SOURCE.txt",
-          "size": 995,
-          "sha256": "10dfb5ed2aa96a56ed4a66a7242ee0c0fd12e7d769c60752d0cc050cd8d08ffc"
+          "size": 1005,
+          "sha256": "fb012ff75e9909ba3cdee37616c330c3760b8068094fd8c285a7a3675ecfcb77"
         },
         {
           "name": "cz_corrections.bin",
-          "size": 16187002,
-          "sha256": "c77c3788393e42ed18e55967d1a8efe043dba5dd50b58f538a2d44f5b7f37ffa"
+          "size": 16045958,
+          "sha256": "69372f4003141350b88b33c44b0b99919f48dbfedb07cce8ca2fdc6b55f280ef"
         },
         {
           "name": "trie.bin",
@@ -44,10 +44,10 @@
           "sha256": "45344235abc3e56dd73d45885bae7355c464427bc1c043aeccd9f848f7f30bd6"
         }
       ],
-      "file": "cs-4.zip",
-      "size": 6734235,
-      "sha256": "f5a3f5f78a377b593b7817cfbbc13d12c31cd1a1746e2cda791d313dd5d53311",
-      "installedSize": 31269013
+      "file": "cs-5.zip",
+      "size": 6653429,
+      "sha256": "747495171b91cbc7db2c83489dab187fd343ad44b5d979fba9070baabe40247d",
+      "installedSize": 31127979
     },
     {
       "id": "de",

@@ -1,6 +1,6 @@
 # Third-party notices
 
-## Czech – `cs-4.zip`
+## Czech – `cs-5.zip` (and the older `cs-4.zip`)
 The Czech dictionary (`trie.bin`) and autocorrection table (`cz_corrections.bin`) are derived from:
 
 1. **Hunspell cs_CZ** spelling dictionary, 2021 version, as shipped with LibreOffice,
@@ -12,7 +12,7 @@ The Czech dictionary (`trie.bin`) and autocorrection table (`cz_corrections.bin`
    Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
 
 Changes: selected word forms, removed accents to form key paths, stored them as a prefix tree, and built a table
-mapping each unaccented spelling to one accented Czech word. The adapted files remain under the licences above.
+mapping unaccented spellings to the most frequent accented Czech word. The adapted files remain under the licences above.
 
 ## German, Italian, Spanish – `de-1.zip`, `it-1.zip`, `es-1.zip`
 Adapted from **FrequencyWords** by Hermit Dave (2018 lists, commit `525f9b560de45753a5ea01069454e72e9aa541c6`),

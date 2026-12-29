@@ -7,6 +7,7 @@ All packs are free material adapted from public word lists: Czech under GNU GPL 
 German, Italian and Spanish under CC BY-SA 4.0. See [NOTICE.md](NOTICE.md) for sources and licences.
 
 - `manifest.json` – list of packs with sizes and checksums
-- `cs-4.zip`, `de-1.zip`, `it-1.zip`, `es-1.zip` – the packs
+- `cs-5.zip`, `de-1.zip`, `it-1.zip`, `es-1.zip` – the packs
+- `cs-4.zip` – the previous Czech pack, for app version 1.34
 
 See also [COPYRIGHT.md](COPYRIGHT.md).
