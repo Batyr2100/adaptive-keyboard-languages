@@ -1,7 +1,6 @@
 {
   "format": 2,
   "dictionaryFormat": "AKT2",
-  "packFormat": "AKX1",
   "languages": [
     {
       "id": "en",
@@ -23,7 +22,7 @@
       "layout": "qwertz",
       "autocorrect": true,
       "bundled": false,
-      "version": 2,
+      "version": 3,
       "licence": "All rights reserved - for use in Adaptive Keyboard only",
       "source": "Adaptive Keyboard Czech dictionary and autocorrection table",
       "words": 798506,
@@ -35,20 +34,20 @@
           "sha256": "46c4d22b2a62a0f0ab32c09e6cd52c37575f18418049c9eae925498a4b3c52fd"
         },
         {
-          "name": "corrections.dat",
-          "size": 4679918,
-          "sha256": "f5611856b93e38bcb55b57d9daff717ac0d3e28252abeed6a5c00facfe5d8e2f"
+          "name": "cz_corrections.bin",
+          "size": 16187002,
+          "sha256": "c77c3788393e42ed18e55967d1a8efe043dba5dd50b58f538a2d44f5b7f37ffa"
         },
         {
-          "name": "trie.dat",
-          "size": 2053458,
-          "sha256": "7f5755e9f7096484180f35d2980b43578255444b039fc59fe075edd2da3b6cb4"
+          "name": "trie.bin",
+          "size": 15081016,
+          "sha256": "45344235abc3e56dd73d45885bae7355c464427bc1c043aeccd9f848f7f30bd6"
         }
       ],
-      "file": "cs-2.zip",
-      "size": 6733845,
-      "sha256": "7dcafe4a78465ccfc797ceadbfc8f85db17e22466c33bc2dcd4aef65501e55e9",
-      "installedSize": 6733588
+      "file": "cs-3.zip",
+      "size": 6733823,
+      "sha256": "a56ba5ee96a79aeacef8a657ac3b00c8f2d419f4f27dd6e433a4ef5af75fc01c",
+      "installedSize": 31268230
     },
     {
       "id": "de",
